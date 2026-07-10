@@ -1,7 +1,12 @@
-
 Customer Churn Prediction
 
-A Machine Learning project that predicts whether a customer is likely to leave a service.
+A Machine Learning project that predicts whether a customer is likely to leave a service based on customer data.
+
+Features
+
+- Data preprocessing using Pandas
+- Customer churn prediction using Machine Learning
+- Model evaluation and performance metrics
 
 Technologies Used
 
@@ -10,12 +15,15 @@ Technologies Used
 - Scikit-learn
 - Machine Learning
 
-Files
+Project Structure
 
-- customer_churn.py
-- customer_churn.csv
+customer_churn_prediction/
+├── customer_churn.py
+├── customer_churn.csv
+└── README.md
 
 Author
 
 Abhishek Sharma
-BCA (AI/ML) Student | Aspiring Generative AI Engineer
+BCA (AI/ML) Student
+Aspiring Generative AI Engineer
