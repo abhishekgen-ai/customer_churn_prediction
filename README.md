@@ -24,6 +24,5 @@ customer_churn_prediction/
 
 Author
 
-Abhishek Sharma
-BCA (AI/ML) Student
+Abhishek Sharma (AI/ML) Student
 Aspiring Generative AI Engineer
